@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=adskidmgr Scheme Handler
+Exec=sh -c 'env WINEPREFIX="/home/smoothzee/.fusion360/wineprefixes/default" wine "/home/smoothzee/.fusion360/wineprefixes/default/drive_c/users/smoothzee/AppData/Local/Autodesk/webdeploy/production/10477bbe50cc169c7bd2cee9059bc7c9d0b71ec0/Autodesk Identity Manager/AdskIdentityManager.exe" "%u"'
+StartupNotify=false
+MimeType=x-scheme-handler/adskidmgr;
